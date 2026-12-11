@@ -18,6 +18,9 @@ endif
 # Inherit from zuma
 include device/google/zuma/common.mk
 
+# PixelParts
+-include packages/apps/PixelParts/device.mk
+
 # Bionic
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := true
 
