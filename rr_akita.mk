@@ -12,6 +12,7 @@ DEVICE_CODENAME := akita
 DEVICE_PATH := device/google/akita
 VENDOR_PATH := vendor/google/akita
 $(call inherit-product, $(DEVICE_PATH)/aosp_$(DEVICE_CODENAME).mk)
+$(call inherit-product, vendor/google/faceunlock/config.mk)
 
 # Device identifier. This must come after all inclusions
 PRODUCT_NAME := rr_$(DEVICE_CODENAME)
